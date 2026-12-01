@@ -10,9 +10,9 @@
 
 <p align="center">
   <a href="https://mellow-data-portal.pages.dev">Mellow Data Portal</a> &middot;
-  <a href="https://mellow-domain-spam.seris-omarchakib.workers.dev/openapi.json">OpenAPI 3.1</a> &middot;
-  <a href="https://mellow-domain-spam.seris-omarchakib.workers.dev/.well-known/mcp/server-card.json">MCP Server Card</a> &middot;
-  <a href="https://mellow-domain-spam.seris-omarchakib.workers.dev/llms.txt">llms.txt</a>
+  <a href="https://mellow-domain-spam.mellow-data.workers.dev/openapi.json">OpenAPI 3.1</a> &middot;
+  <a href="https://mellow-domain-spam.mellow-data.workers.dev/.well-known/mcp/server-card.json">MCP Server Card</a> &middot;
+  <a href="https://mellow-domain-spam.mellow-data.workers.dev/llms.txt">llms.txt</a>
 </p>
 
 ---
@@ -30,7 +30,7 @@ WHOIS history and backlink metrics often miss domains that were repurposed into 
 
 ## MCP Tools
 
-All four tools are read-only and run over Streamable HTTP (`POST` JSON-RPC 2.0) at `https://mellow-domain-spam.seris-omarchakib.workers.dev/mcp`.
+All four tools are read-only and run over Streamable HTTP (`POST` JSON-RPC 2.0) at `https://mellow-domain-spam.mellow-data.workers.dev/mcp`.
 
 | Tool | Auth | What It Does |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ Add this entry to `claude_desktop_config.json` or `.cursor/mcp.json`:
   "mcpServers": {
     "mellow-domain-spam": {
       "type": "http",
-      "url": "https://mellow-domain-spam.seris-omarchakib.workers.dev/mcp"
+      "url": "https://mellow-domain-spam.mellow-data.workers.dev/mcp"
     }
   }
 }
@@ -69,7 +69,7 @@ Add this entry to `.vscode/mcp.json`:
   "servers": {
     "mellow-domain-spam": {
       "type": "http",
-      "url": "https://mellow-domain-spam.seris-omarchakib.workers.dev/mcp"
+      "url": "https://mellow-domain-spam.mellow-data.workers.dev/mcp"
     }
   }
 }
@@ -84,7 +84,7 @@ Include `X-API-Key` in `headers` for full paginated access:
   "mcpServers": {
     "mellow-domain-spam": {
       "type": "http",
-      "url": "https://mellow-domain-spam.seris-omarchakib.workers.dev/mcp",
+      "url": "https://mellow-domain-spam.mellow-data.workers.dev/mcp",
       "headers": {
         "X-API-Key": "YOUR_API_KEY"
       }
@@ -100,25 +100,25 @@ Include `X-API-Key` in `headers` for full paginated access:
 Check live domain and Wayback snapshot counts:
 
 ```bash
-curl -s "https://mellow-domain-spam.seris-omarchakib.workers.dev/v1/health"
+curl -s "https://mellow-domain-spam.mellow-data.workers.dev/v1/health"
 ```
 
 Browse active `.com` closeout domains (free 5-row preview):
 
 ```bash
-curl -s "https://mellow-domain-spam.seris-omarchakib.workers.dev/v1/domains?tld=com&limit=3"
+curl -s "https://mellow-domain-spam.mellow-data.workers.dev/v1/domains?tld=com&limit=3"
 ```
 
 Inspect a single domain's Wayback `/web/{ts}id_/` snapshots and screening summary:
 
 ```bash
-curl -s "https://mellow-domain-spam.seris-omarchakib.workers.dev/v1/domains/pjac-corp.com"
+curl -s "https://mellow-domain-spam.mellow-data.workers.dev/v1/domains/pjac-corp.com"
 ```
 
 Fetch low-spam clean picks:
 
 ```bash
-curl -s "https://mellow-domain-spam.seris-omarchakib.workers.dev/v1/clean-picks?tld=com&limit=3"
+curl -s "https://mellow-domain-spam.mellow-data.workers.dev/v1/clean-picks?tld=com&limit=3"
 ```
 
 ---
