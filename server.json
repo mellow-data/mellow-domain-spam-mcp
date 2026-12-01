@@ -19,7 +19,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mellow-domain-spam.seris-omarchakib.workers.dev/mcp",
+      "url": "https://mellow-domain-spam.mellow-data.workers.dev/mcp",
       "headers": [
         {
           "name": "X-API-Key",
