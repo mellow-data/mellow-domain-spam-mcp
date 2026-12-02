@@ -106,30 +106,30 @@ curl -s "https://mellow-domain-spam.mellow-data.workers.dev/v1/health"
 Browse active `.com` closeout domains (free 5-row preview):
 
 ```bash
-curl -s "https://mellow-domain-spam.mellow-data.workers.dev/v1/domains?tld=com&limit=3"
+curl -s -H "X-API-Key: YOUR_API_KEY" "https://mellow-domain-spam.mellow-data.workers.dev/v1/domains?tld=com&limit=3"
 ```
 
 Inspect a single domain's Wayback `/web/{ts}id_/` snapshots and screening summary:
 
 ```bash
-curl -s "https://mellow-domain-spam.mellow-data.workers.dev/v1/domains/pjac-corp.com"
+curl -s -H "X-API-Key: YOUR_API_KEY" "https://mellow-domain-spam.mellow-data.workers.dev/v1/domains/pjac-corp.com"
 ```
 
 Fetch low-spam clean picks:
 
 ```bash
-curl -s "https://mellow-domain-spam.mellow-data.workers.dev/v1/clean-picks?tld=com&limit=3"
+curl -s -H "X-API-Key: YOUR_API_KEY" "https://mellow-domain-spam.mellow-data.workers.dev/v1/clean-picks?tld=com&limit=3"
 ```
 
 ---
 
 ## Related Mellow Data Servers
 
-- **Mellow Data MCP (6 Public Datasets, 97,343 Rows):** [mellow-data/mellow-data-mcp](https://github.com/mellow-data/mellow-data-mcp)
+- **Mellow Data MCP (6 Public Datasets, 95,722 Rows):** [mellow-data/mellow-data-mcp](https://github.com/mellow-data/mellow-data-mcp)
 - **Mellow Visual IP Watch MCP (UKIPO + WIPO Hague):** [mellow-data/mellow-ip-watch-mcp](https://github.com/mellow-data/mellow-ip-watch-mcp)
 - **Mellow Arabic Official Gazette MCP (Qatar + Egypt):** [mellow-data/mellow-arabic-gazette-mcp](https://github.com/mellow-data/mellow-arabic-gazette-mcp)
 - **Live Portal:** [mellow-data-portal.pages.dev](https://mellow-data-portal.pages.dev)
-- **Support:** `support@mellowdata.dev`
+- **Support:** `y4gamer2@gmail.com`
 
 ## License
 
