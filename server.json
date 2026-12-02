@@ -4,7 +4,7 @@
   "title": "Mellow Expiring Domain Visual Spam MCP",
   "description": "Wayback visual spam screening for expiring GoDaddy and Dynadot closeout domains over Remote MCP.",
   "version": "1.0.1",
-  "websiteUrl": "https://mellow-data-portal.pages.dev",
+  "websiteUrl": "https://mellowdata.net",
   "repository": {
     "url": "https://github.com/mellow-data/mellow-domain-spam-mcp",
     "source": "github"
@@ -21,7 +21,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mellow-domain-spam.mellow-data.workers.dev/mcp",
+      "url": "https://domains.mellowdata.net/mcp",
       "headers": [
         {
           "name": "X-API-Key",
